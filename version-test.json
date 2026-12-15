@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "required_version": "#Test",
+  "sha256": "5edb7e52f6a618ce0a0a032f96441c184284672761720265deb0eda05e3cea71",
+  "download_url": "",
+  "message": "Une nouvelle version de JuMine est disponible.",
+  "signature": "R/j2bI8wu80WaLuzLAo1SVcnpVVexivBUDzZmeJs31mnRagIh2poGbwM1U41qokChZWsqFEV8Xis7R9fj2v4Dw=="
+}

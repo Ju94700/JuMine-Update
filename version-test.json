@@ -1,8 +1,8 @@
 {
   "enabled": true,
   "required_version": "#Test",
-  "sha256": "8c808d0ca159bac9fe07ffb7ee088c83b4c86046cc52329bf20c53dfddb17289",
+  "sha256": "23c5d0b8a3209275e986c172b3ad005333c7527e6174cf00030ac915d1f04555",
   "download_url": "",
   "message": "Une nouvelle version de JuMine est disponible.",
-  "signature": "eauxxH4Hm+lSLaFgwumNXPCk1/Ow6YBv7oS9RnBxFJG+woNVAGcBDW9mj3Ayoo2vQgjmKP7OGyIBY5I5XbMQCw=="
+  "signature": "CIWM3vuIvIFrXyRRUx4JVtYHce1Go/zLi/MiTVAYfAzY8TrwjTuOnbDqKA8s71hcfNmFQxICHZEfQB2jgHynBA=="
 }
